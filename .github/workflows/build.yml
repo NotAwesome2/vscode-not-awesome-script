@@ -21,7 +21,7 @@ jobs:
     # `build` job already validated nix against this commit minutes earlier,
     # and the nix output isn't attached to the GitHub release.
     if: ${{ github.event_name != 'workflow_dispatch' }}
-    uses: SpiralP/github-reusable-workflows/.github/workflows/build.yml@cf7bf7ca065a2139e5c8c4a8a506b4c4efa6b275 # main
+    uses: SpiralP/github-reusable-workflows/.github/workflows/build.yml@7063d469572184a46127b573c8415736b31ee61d # main
 
   package:
     name: Package VSIX
