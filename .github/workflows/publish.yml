@@ -20,7 +20,7 @@ jobs:
       - run: npm install
 
       - name: Publish to Visual Studio Code Marketplace
-        uses: HaaLeo/publish-vscode-extension@ca5561daa085dee804bf9f37fe0165785a9b14db # v2.0.0
+        uses: HaaLeo/publish-vscode-extension@f72f8a435f000ee1119a21d8344a492cb3f116e7 # v2.2.0
         with:
           pat: ${{ secrets.VS_MARKETPLACE_TOKEN }}
           registryUrl: https://marketplace.visualstudio.com
@@ -36,6 +36,6 @@ jobs:
       - run: npm install
 
       - name: Publish to Open VSX Registry
-        uses: HaaLeo/publish-vscode-extension@ca5561daa085dee804bf9f37fe0165785a9b14db # v2.0.0
+        uses: HaaLeo/publish-vscode-extension@f72f8a435f000ee1119a21d8344a492cb3f116e7 # v2.2.0
         with:
           pat: ${{ secrets.OPEN_VSX_TOKEN }}
